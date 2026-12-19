@@ -1,0 +1,68 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F6F2"
+    android:fillViewport="true">
+
+ <LinearLayout
+     android:layout_width="match_parent"
+     android:layout_height="match_parent"
+     android:orientation="vertical"
+     android:gravity="center"
+     android:padding="28dp">
+
+
+  <TextView
+      android:layout_width="110dp"
+      android:layout_height="110dp"
+      android:gravity="center"
+      android:text="S"
+      android:textSize="58sp"
+      android:textStyle="bold"
+      android:textColor="#FFFFFF"
+      android:background="#24734B"
+      android:layout_marginBottom="28dp" />
+
+  <!-- App Name -->
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="STORE MANAGEMENT"
+      android:textSize="27sp"
+      android:textStyle="bold"
+      android:textColor="#18352A"
+      android:gravity="center"
+      android:padding="8dp"
+      android:letterSpacing="0.06" />
+
+  <!-- Tagline -->
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Manage your store easily"
+      android:textSize="17sp"
+      android:textColor="#60756A"
+      android:gravity="center"
+      android:padding="8dp"
+      android:layout_marginTop="10dp" />
+
+  <!-- Divider -->
+  <View
+      android:layout_width="65dp"
+      android:layout_height="3dp"
+      android:background="#24734B"
+      android:layout_marginTop="28dp" />
+
+  <!-- Welcome Text -->
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Smart • Simple • Organized"
+      android:textSize="14sp"
+      android:textColor="#718278"
+      android:gravity="center"
+      android:layout_marginTop="22dp" />
+
+ </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@android:drawable/sym_def_app_icon"
+        android:label="Store Management"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StoreManagement">
+
+        <!-- Splash Screen: Launcher Activity -->
+        <activity
+            android:name=".Splash"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+        <!-- Admin Login -->
+        <activity
+            android:name=".Login"
+            android:exported="false" />
+
+        <!-- Dashboard -->
+        <activity
+            android:name=".Dashboard"
+            android:exported="false" />
+
+        <!-- Product Management -->
+        <activity
+            android:name=".Products"
+            android:exported="false" />
+
+        <!-- Inventory -->
+        <activity
+            android:name=".Inventory"
+            android:exported="false" />
+
+        <!-- Orders -->
+        <activity
+            android:name=".Orders"
+            android:exported="false" />
+
+        <!-- Add Order -->
+        <activity
+            android:name=".AddOrder"
+            android:exported="false" />
+
+        <!-- Reports -->
+        <activity
+            android:name=".Reports"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

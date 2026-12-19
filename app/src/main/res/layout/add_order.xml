@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F6F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#18352A"
+            android:padding="24dp"
+            android:layout_marginBottom="22dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="STORE MANAGEMENT"
+                android:textColor="#A8D5B8"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.12" />
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Create New Order"
+                android:textSize="27sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enter product details to create an order."
+                android:textSize="14sp"
+                android:textColor="#D5E5DA"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <!-- Order Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:padding="20dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Order Information"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#18352A"
+                android:layout_marginBottom="18dp" />
+
+            <!-- Product ID -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Product ID"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#18352A"
+                android:layout_marginBottom="7dp" />
+
+            <EditText
+                android:id="@+id/orderProductId"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:hint="Enter product ID"
+                android:inputType="number"
+                android:singleLine="true"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:backgroundTint="#A8C8B3"
+                android:layout_marginBottom="18dp" />
+
+            <!-- Order Quantity -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Order Quantity"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#18352A"
+                android:layout_marginBottom="7dp" />
+
+            <EditText
+                android:id="@+id/orderQuantity"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:hint="Enter quantity"
+                android:inputType="number"
+                android:singleLine="true"
+                android:padding="14dp"
+                android:textSize="15sp"
+                android:backgroundTint="#A8C8B3"
+                android:layout_marginBottom="22dp" />
+
+            <!-- Create Order Button -->
+            <Button
+                android:id="@+id/createOrderButton"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:text="Create Order"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#24734B" />
+
+        </LinearLayout>
+
+        <!-- Information Note -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Please check the Product ID and quantity before creating an order."
+            android:textSize="13sp"
+            android:textColor="#60756A"
+            android:gravity="center"
+            android:padding="12dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/backButton"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Back to Dashboard"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#24734B"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>

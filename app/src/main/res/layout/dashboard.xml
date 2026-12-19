@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F1F6F2"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Dashboard Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#18352A"
+            android:padding="24dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="STORE MANAGEMENT"
+                android:textColor="#A9D5B9"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.12" />
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Dashboard"
+                android:textSize="29sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                android:id="@+id/welcome"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Welcome, Admin"
+                android:textSize="15sp"
+                android:textColor="#D5E5D9"
+                android:layout_marginTop="8dp" />
+
+        </LinearLayout>
+
+        <!-- Overview Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Store Overview"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#18352A"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Products Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:padding="18dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TOTAL PRODUCTS"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#718579" />
+
+            <TextView
+                android:id="@+id/productCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#24734B"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <!-- Stock Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:padding="18dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TOTAL STOCK UNITS"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#718579" />
+
+            <TextView
+                android:id="@+id/stockCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#24734B"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <!-- Orders Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:padding="18dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TOTAL ORDERS"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#718579" />
+
+            <TextView
+                android:id="@+id/orderCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#24734B"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <!-- Revenue Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:elevation="3dp"
+            android:padding="18dp"
+            android:layout_marginBottom="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="TOTAL REVENUE"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:textColor="#718579" />
+
+            <TextView
+                android:id="@+id/revenueCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Rs. 0"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#24734B"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <!-- Navigation Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Manage Your Store"
+            android:textSize="21sp"
+            android:textStyle="bold"
+            android:textColor="#18352A"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Product Management -->
+        <Button
+            android:id="@+id/productsButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Product Management"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#24734B"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Inventory -->
+        <Button
+            android:id="@+id/inventoryButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Inventory Management"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#24734B"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Orders -->
+        <Button
+            android:id="@+id/ordersButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Manage Orders"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#24734B"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Reports -->
+        <Button
+            android:id="@+id/reportsButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Sales Reports"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#24734B"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Logout -->
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Logout"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#B3261E"
+            android:backgroundTint="#FCE8E6"
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>
